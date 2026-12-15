@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10131c">
+  <meta name="description" content="Estúdio IA — sua produtora audiovisual automatizada.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+  <title>ESTÚDIO IA</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Estúdio IA início"><span class="brandmark">✦</span><span>ESTÚDIO <b>IA</b></span></a>
+    <span class="version">VERSÃO 1.0</span>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> PRODUTORA AUDIOVISUAL INTELIGENTE</div>
+      <h1>Sua ideia.<br><em>Um vídeo completo.</em></h1>
+      <p class="lead">Informe o tema. O Estúdio IA organiza o roteiro e as cenas para iniciar sua produção.</p>
+    </section>
+
+    <section class="panel create-panel">
+      <label for="topic">QUAL É O TEMA DO SEU VÍDEO?</label>
+      <textarea id="topic" maxlength="500" placeholder="Ex.: A história de Moisés e a travessia do Mar Vermelho..." rows="3"></textarea>
+      <div class="settings">
+        <div class="field">
+          <label for="format">FORMATO</label>
+          <select id="format">
+            <option value="youtube">YouTube tradicional (16:9)</option>
+            <option value="shorts">YouTube Shorts (9:16)</option>
+            <option value="tiktok">TikTok (9:16)</option>
+            <option value="reels">Instagram Reels (9:16)</option>
+            <option value="facebook">Facebook (16:9)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="duration">DURAÇÃO DESEJADA</label>
+          <select id="duration">
+            <option value="60 segundos">Até 1 minuto</option>
+            <option value="3 minutos" selected>3 minutos</option>
+            <option value="5 minutos">5 minutos</option>
+            <option value="10 minutos">10 minutos</option>
+            <option value="15 minutos">15 minutos</option>
+          </select>
+        </div>
+      </div>
+      <button id="createBtn" class="primary">✦ INICIAR PRODUÇÃO <span>→</span></button>
+      <p class="micro">Seus projetos ficam salvos neste aparelho. A geração por IA depende da publicação e configuração do serviço de produção.</p>
+    </section>
+
+    <section id="workspace" class="panel hidden">
+      <div class="section-head">
+        <div><div class="eyebrow">PROJETO EM ANDAMENTO</div><h2 id="projectTitle">Novo projeto</h2></div>
+        <span id="status" class="status">RASCUNHO</span>
+      </div>
+      <div id="progress" class="progress"><span></span></div>
+      <p id="statusText" class="muted">Aguardando início.</p>
+      <div id="result" class="result hidden">
+        <div class="tabs"><button class="tab active" data-tab="script">ROTEIRO</button><button class="tab" data-tab="scenes">CENAS</button></div>
+        <div id="scriptTab" class="tabcontent"></div>
+        <div id="scenesTab" class="tabcontent hidden"></div>
+        <div class="actions"><button id="copyBtn" class="secondary">Copiar roteiro</button><button id="saveBtn" class="secondary">Salvar alterações</button></div>
+      </div>
+    </section>
+
+    <section class="history">
+      <div class="section-head"><div><div class="eyebrow">SUA BIBLIOTECA</div><h2>Meus projetos</h2></div><span id="count" class="muted">0 projetos</span></div>
+      <div id="projects" class="project-list"><div class="empty">Seus projetos criados aparecerão aqui.</div></div>
+    </section>
+    <footer>ESTÚDIO IA <span>•</span> Construindo sua produtora, etapa por etapa.</footer>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

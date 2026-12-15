@@ -1,0 +1,10 @@
+{
+  "name": "ESTÚDIO IA",
+  "short_name": "Estúdio IA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1018",
+  "theme_color": "#10131c",
+  "lang": "pt-BR",
+  "icons": []
+}
